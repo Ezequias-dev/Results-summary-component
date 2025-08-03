@@ -1,0 +1,19 @@
+.default__button {
+  height: 56px;
+  width: 100%;
+  max-width: 315px;
+  border-radius: 128px;
+  border: none;
+  background-color: var(--navy-950);
+  color: var(--white);
+}
+
+.active__button {
+  height: 56px;
+  width: 100%;
+  max-width: 315px;
+  border-radius: 128px;
+  border: none;
+  background: var(--gradient-2);
+  color: var(--white);
+}
