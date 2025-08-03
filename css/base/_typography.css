@@ -51,7 +51,7 @@
   letter-spacing: var(--ls-normal);
 }
 
-.preset-5 {
+.preset-5-bold {
   font-size: var(--fs-preset-5);
   font-weight: var(--fw-bold);
   line-height: var( --lh-loose);
