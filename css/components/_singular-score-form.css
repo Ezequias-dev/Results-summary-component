@@ -5,8 +5,6 @@
   align-items: center;
   height: 56px;
   width: 100%;
-  max-width: 315px;
-  min-width: 269px;
   border-radius: var(--spacing-150);
   background-color: var(--red-50);
   padding: 0 1.7rem;
@@ -37,4 +35,28 @@
 
 .summary__item--score span:last-child {
   opacity: 0.5;
+}
+
+.memory {
+  background-color: var(--yellow-50);
+}
+
+.memory p {
+  color: var(--yellow-400);
+}
+
+.verbal {
+  background-color: var(--green-50);
+}
+
+.verbal p {
+  color: var(--green-500);
+}
+
+.visual {
+  background-color: var(--blue-50);
+}
+
+.visual p {
+  color: var(--blue-800);
 }
