@@ -1,65 +1,28 @@
 :root {
-  /* Colors */
+  --white: hsl(0 0% 100%);
+  --navy-950: hsl(224 30% 27%);
+  --navy-200: hsl(241 100% 89%);
+  --navy-50: hsl(221 100% 96%);
 
-  --white: rgb(255, 255, 255);
-  --black: rgb(0, 0, 0);
+  --blue-800: hsl(234 85% 45%);
+  --blue-50: hsl(234 71% 97%);
+  --yellow-400: hsl(39 100% 56%);
+  --yellow-50: hsl(39 100% 97%);
+  --red-400: hsl(0 100% 67%);
+  --red-50: hsl(0 100% 98%);
+  --green-500: hsl(166 100% 37%);
+  --green-50: hsl(166 100% 97%);
 
-  /* Navy */
-  --navy-950: rgb(48, 59, 89);
-  --navy-200: rgb(202, 201, 255);
-  --navy-50: rgb(236, 242, 255);
+  --result-gradient: linear-gradient(
+    180deg,
+    hsl(252 100% 67%) 0%,
+    hsl(241 81% 54%) 100%
+  );
+  --score-gradient: linear-gradient(
+    180deg,
+    hsla(256 72% 46% / 1) 0%,
+    hsla(241 72% 46% / 0) 100%
+  );
 
-  /* Blue */
-  --blue-800: rgb(17, 37, 214);
-  --blue-50: rgb(243, 244, 253);
-
-  /* Yellow */
-  --yellow-400: rgb(255, 178, 30);
-  --yellow-50: rgb(255, 251, 244);
-
-  /* Red */
-  --red-400: rgb(255, 85, 85);
-  --red-50: rgb(255, 246, 246);
-
-  /* Green */
-  --green-500: rgb(0, 187, 143);
-  --green-50: rgb(242, 255, 249);
-
-  /* Gradient */
-  --gradient-1: linear-gradient(180deg, rgba(77, 33, 201, 1) 0%, rgba(37, 33, 201, 0) 100%);
-  --gradient-2: linear-gradient(180deg, rgba(119, 85, 255, 1) 0%, rgba(47, 44, 233, 1) 100%);
-
-  /* Typhograpy */
-
-  /* Font Family */
-  --ff-base: "Hanken Grotesk", sans-serif;
-
-  /* Font Sizes */
-  --fs-preset-1: 7.2rem;
-  --fs-preset-2: 5.6rem;
-  --fs-preset-3: 3.2rem;
-  --fs-preset-4: 2.4rem;
-  --fs-preset-5: 1.8rem;
-  --fs-preset-6: 1.6rem;
-
-  /* Font Weights */
-  --fw-medium: 500;
-  --fw-bold: 700;
-  --fw-extrabold: 800;
-
-  /* Line Height */
-  --lh-tight: 100%;
-  --lh-loose: 130%;
-
-  /* Letter Spacing */
-  --ls-normal: 0rem;
-  
-  /* Spacing */
-  --spacing-0: 0rem;
-  --spacing-100: 0.8rem;
-  --spacing-150: 1.2rem;
-  --spacing-200: 1.6rem;
-  --spacing-300: 2.4rem;
-  --spacing-400: 3.2rem;
-  --spacing-1000: 8rem;
+  --font-family: "Hanken Grotesk", sans-serif;
 }

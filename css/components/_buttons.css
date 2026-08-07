@@ -1,14 +1,21 @@
-.default__button {
-  height: 56px;
+.continue-button {
   width: 100%;
-  border-radius: 128px;
-  border: none;
-  background-color: var(--navy-950);
+  min-height: 3.5rem;
+  margin-top: 2.5625rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--navy-950);
   color: var(--white);
+  font-weight: 700;
   cursor: pointer;
 }
 
-.default__button:hover {
-  background: var(--gradient-2);
-  color: var(--white);
+.continue-button:hover,
+.continue-button:active {
+  background: var(--result-gradient);
+}
+
+.continue-button:focus-visible {
+  outline: 0.1875rem solid var(--blue-800);
+  outline-offset: 0.1875rem;
 }
